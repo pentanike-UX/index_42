@@ -1,0 +1,35 @@
+[
+  {
+    "title": "Sample Demo",
+    "desc": "Project preview",
+    "category": "demo",
+    "thumb": "/assets/thumbs/default.jpg",
+    "url": "/content/sample-demo/",
+    "date": "2026-04-01",
+    "tags": [
+      "General"
+    ]
+  },
+  {
+    "title": "UX Audit Explore Result",
+    "desc": "Project preview",
+    "category": "project",
+    "tags": [
+      "UX"
+    ],
+    "thumb": "/assets/thumbs/default.jpg",
+    "url": "/content/ux-audit-explore-result/",
+    "date": "2026-04-01"
+  },
+  {
+    "title": "UX Report 2026-04",
+    "desc": "Project preview",
+    "category": "report",
+    "thumb": "/assets/thumbs/default.jpg",
+    "url": "/content/2026-04-ux-report/",
+    "date": "2026-04-01",
+    "tags": [
+      "UX"
+    ]
+  }
+]
